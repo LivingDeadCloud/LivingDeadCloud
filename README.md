@@ -53,26 +53,6 @@
   <a href="https://github.com/LivingDeadCloud/OrcGladiator_analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=LivingDeadCloud&repo=OrcGladiator_analysis&hide_border=true" alt="OrcGladiator_analysis"></a>
 </p>
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LivingDeadCloud&show_icons=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LivingDeadCloud&layout=compact&langs_count=6&hide_border=true&theme=default" alt="Top languages">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LivingDeadCloud&hide_border=true" alt="GitHub streak">
-</p>
-
-<!-- STATS:START -->
-| | |
-|---|---|
-| 📦 Repository pubblici | **2** |
-| ⭐ Stelle totali | **0** |
-| 🧰 Linguaggi principali | Python (1), JASS (1) |
-| 🔄 Ultimo aggiornamento | [ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) (2026-12-12) |
-| 🌟 [OrcGladiator_analysis](https://github.com/LivingDeadCloud/OrcGladiator_analysis) | ⭐ 0 · 🍴 0 · JASS · aggiornato il 2026-10-31 |
-<!-- STATS:END -->
-
 ### ⚡ Recent activity
 
 <!-- ACTIVITY:START -->
