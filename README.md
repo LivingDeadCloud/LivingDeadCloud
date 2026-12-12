@@ -44,9 +44,9 @@
 
 | Project | What it is |
 |---|---|
-| 🩺 [**ivn-rin-api**](https://github.com/LivingDeadCloud/ivn-rin-api) | REST API serving my Italian biomedical NER model ([MedPsyNIT](https://huggingface.co/IVN-RIN/MedPsyNIT)): from research model to production-style service, built with FastAPI and Docker, with validation and sliding-window inference for long notes. Next up: tests, CI/CD and AWS deployment. |
-| 🤗 [**IVN-RIN models**](https://huggingface.co/IVN-RIN) | Italian biomedical language models (NER, QA) trained on multi-hospital data, 100k+ downloads. |
-| ⚔️ [**OrcGladiator_analysis**](https://github.com/LivingDeadCloud/OrcGladiator_analysis) | Data analysis for the *Orc Gladiators* map of Warcraft 3 game: a custom parser for game replays, per-class and per-wave analytics (damage, healing, abilities, mana) and an interactive dashboard. |
+| 🩺&nbsp;[**ivn-rin-api**](https://github.com/LivingDeadCloud/ivn-rin-api) | REST API serving my Italian biomedical NER model ([MedPsyNIT](https://huggingface.co/IVN-RIN/MedPsyNIT)): from research model to production-style service, built with FastAPI and Docker, with validation and sliding-window inference for long notes. Next up: tests, CI/CD and AWS deployment. |
+| 🤗&nbsp;[**IVN-RIN models**](https://huggingface.co/IVN-RIN) | Italian biomedical language models (NER, QA) trained on multi-hospital data, 100k+ downloads. |
+| ⚔️&nbsp;[**OrcGladiator_analysis**](https://github.com/LivingDeadCloud/OrcGladiator_analysis) | Data analysis for the *Orc Gladiators* map of Warcraft 3 game: a custom parser for game replays, per-class and per-wave analytics (damage, healing, abilities, mana) and an interactive dashboard. |
 
 <p align="center">
   <a href="https://github.com/LivingDeadCloud/ivn-rin-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=LivingDeadCloud&repo=ivn-rin-api&hide_border=true" alt="ivn-rin-api"></a>
