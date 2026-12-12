@@ -61,11 +61,26 @@
 </p>
 
 <!-- STATS:START -->
+| | |
+|---|---|
+| 📦 Repository pubblici | **2** |
+| ⭐ Stelle totali | **0** |
+| 🧰 Linguaggi principali | Python (1), JASS (1) |
+| 🔄 Ultimo aggiornamento | [ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) (2026-12-12) |
+| 🌟 [OrcGladiator_analysis](https://github.com/LivingDeadCloud/OrcGladiator_analysis) | ⭐ 0 · 🍴 0 · JASS · aggiornato il 2026-10-31 |
 <!-- STATS:END -->
 
 ### ⚡ Recent activity
 
 <!-- ACTIVITY:START -->
+1. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-06
+2. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-01
+3. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-01
+4. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-30
+5. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-30
+6. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-26
+7. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-26
+8. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-27
 <!-- ACTIVITY:END -->
 
 ---
