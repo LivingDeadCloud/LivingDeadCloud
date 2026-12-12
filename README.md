@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Claudio 👋</h1>
-<h3 align="center">AI Engineer & Data Scientist · LLM and NLP for Healthcare and Pharma</h3>
+<h3 align="center">LLM Clinical Researcher & Data Scientist · LLM and NLP for Healthcare and Pharma</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/claudio-crema-phd-4aa49567"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
