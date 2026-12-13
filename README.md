@@ -56,14 +56,14 @@
 ### ⚡ Recent activity
 
 <!-- ACTIVITY:START -->
-1. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-06
-2. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-01
-3. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-12-01
-4. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-30
-5. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-30
-6. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-26
-7. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-26
-8. ⬆️ 1 commit su [LivingDeadCloud/ivn-rin-api](https://github.com/LivingDeadCloud/ivn-rin-api) · 2026-11-27
+1. ⬆️ 1 commit su [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
+2. ⬆️ 1 commit su [LivingDeadCloud/OrcGladiator_analysis](https://github.com/LivingDeadCloud/OrcGladiator_analysis) · 2026-12-12
+3. ⬆️ 1 commit su [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
+4. ⬆️ 1 commit su [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
+5. ⬆️ 1 commit su [LivingDeadCloud/OrcGladiator_analysis](https://github.com/LivingDeadCloud/OrcGladiator_analysis) · 2026-12-12
+6. ⬆️ 1 commit su [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
+7. ⬆️ 1 commit su [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
+8. 🆕 Creato branch `main` in [LivingDeadCloud/LivingDeadCloud](https://github.com/LivingDeadCloud/LivingDeadCloud) · 2026-12-12
 <!-- ACTIVITY:END -->
 
 ---
