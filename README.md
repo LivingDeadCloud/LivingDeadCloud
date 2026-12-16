@@ -31,7 +31,13 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**LLM work:** fine-tuning (LoRA/QLoRA, PEFT) · prompt engineering · AI agents · LLM evaluation · clinical NER and Question Answering · OMOP CDM
+**LLM work:**
+- Fine-tuning (LoRA/QLoRA, PEFT)
+- Prompt engineering
+- AI agents
+- LLM evaluation
+- Clinical NER and Question Answering
+- OMOP CDM
 
 ### 🚧 Work in progress
 
